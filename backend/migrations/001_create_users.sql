@@ -1,0 +1,9 @@
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY ,
+    name VARCHAR(50) NOT NULL,
+    email VARCHAR(225) UNIQUE NOT NULL ,
+    password VARCHAR(50) NOT NULL ,
+    role ENUM('candidate' , 'recruiter') DEFAULT 'candidate',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
